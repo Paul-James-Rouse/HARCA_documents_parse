@@ -1,0 +1,5 @@
+.DS_Store
+.env
+outputs/
+*.pyc
+__pycache__/
